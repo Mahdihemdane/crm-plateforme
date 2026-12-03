@@ -1,0 +1,20 @@
+# Dépendances
+node_modules/
+.pnpm-store/
+
+# Builds Next.js
+.next/
+out/
+build/
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Environnement et données locales
+.env
+.env*.local
+.data/
+
+# Logs et couverture
+*.log
+*.webm
+coverage/
